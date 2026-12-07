@@ -14,4 +14,4 @@ Questions or interested in PixelDot2D?
 
 If you have questions about PixelDot2D, need a hand getting started, or simply want to learn more about the framework, feel free to reach out at PixelDot2D@gmail.com. I'm always happy to help.
 
-> **Repository note:** This repository has been around for many years and contains some of my earlier work. Legacy repositories have been archived as I've shifted my focus toward the current PixelDot2D framework. This GitHub is now primarily used for examples, snippets, updates, and development notes.
+> **Repository note:** This repository has been around for many years and contains some of my earlier work. Legacy repositories have been archived as I've shifted my focus toward the current PixelDot2D framework. This GitHub is now primarily used for examples, documentation, snippets, updates, and development notes.
