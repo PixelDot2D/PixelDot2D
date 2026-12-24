@@ -2,7 +2,7 @@ Senior Unity Developer | Core System Architect
 
 Simple to use. Simple to extend. Complexity stays under the hood.
 
-PixelDot2D handles the architecture, optimization, memory management, and system plumbing behind simple, reusable APIs — giving you more time to focus on gameplay, creativity, and building the parts of your game you enjoy most.
+PixelDot2D handles the architecture, optimization, memory management, and system plumbing behind simple, reusable APIs - giving you more time to focus on gameplay, creativity, and building the parts of your game you enjoy most.
 
 ---
 
