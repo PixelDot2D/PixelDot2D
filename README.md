@@ -6,7 +6,7 @@ PixelDot2D handles the architecture, optimization, memory management, and system
 
 ---
 
-**Bring PixelDot2D into your next project — available on the** [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/pixeldot2d-framework-370674).
+**Bring PixelDot2D into your next project - available on the** [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/pixeldot2d-framework-370674).
 
 ---
 
